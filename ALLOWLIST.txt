@@ -1,0 +1,31 @@
+# Files approved for the PUBLIC deployment. Anything not listed here fails the check.
+# Regenerate only after reviewing a new file: see review/DEPLOYMENT.md.
+404.html
+ALLOWLIST.txt
+README.md
+.gitignore
+assets/fonts/LICENSE-IBMPlexMono.txt
+assets/fonts/LICENSE-Inter.txt
+assets/fonts/LICENSE-SpaceGrotesk.txt
+assets/fonts/ibm-plex-mono-latin-400-normal.woff2
+assets/fonts/ibm-plex-mono-latin-500-normal.woff2
+assets/fonts/inter-latin-400-normal.woff2
+assets/fonts/inter-latin-500-normal.woff2
+assets/fonts/inter-latin-600-normal.woff2
+assets/fonts/space-grotesk-latin-500-normal.woff2
+assets/fonts/space-grotesk-latin-600-normal.woff2
+assets/fonts/space-grotesk-latin-700-normal.woff2
+assets/public.css
+assets/public.js
+assets/site.css
+contact-success.html
+demos/favr.html
+demos/library.js
+demos/price-of-peace.html
+demos/voice.html
+images/founder-arianna-zamora.png
+index.html
+netlify.toml
+privacy.html
+research/public-references.js
+robots.txt
